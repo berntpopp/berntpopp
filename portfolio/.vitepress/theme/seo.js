@@ -1,5 +1,5 @@
 // Auto-generated SEO configuration
-// Generated on: 2026-11-23T02:02:20.270Z
+// Generated on: 2026-11-30T02:02:19.067Z
 
 export const seoConfig = {
   "site": {
